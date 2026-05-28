@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Crop Question</title>
+    <link rel="stylesheet" href="crop.css">
+  </head>
+  <body>
+    <main class="workspace">
+      <header class="toolbar">
+        <div>
+          <h1>Crop soal</h1>
+          <p id="sourceTitle">Pilih area soal yang mau dikirim.</p>
+        </div>
+        <div class="toolbar-actions">
+          <button id="resetCrop" class="secondary" type="button">Reset</button>
+          <button id="sendToAi" class="primary" type="button">Ask AI</button>
+        </div>
+      </header>
+
+      <section class="stage">
+        <canvas id="canvas"></canvas>
+      </section>
+
+      <section class="result">
+        <div class="result-head">
+          <h2>Output</h2>
+          <button id="copyAnswer" class="secondary small" type="button">Copy</button>
+        </div>
+        <p id="status" class="status" role="status"></p>
+        <pre id="answer">Belum ada output.</pre>
+      </section>
+    </main>
+
+    <script src="crop.js"></script>
+  </body>
+</html>

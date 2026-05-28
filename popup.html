@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Study Helper AI</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <div>
+          <h1>Study Helper AI</h1>
+          <p>Screenshot, crop soal, lalu kirim ke AI.</p>
+        </div>
+      </header>
+
+      <section class="field">
+        <label for="apiKey">Gemini API key</label>
+        <div class="key-row">
+          <input id="apiKey" type="password" autocomplete="off" spellcheck="false" placeholder="sk-...">
+          <button id="toggleKey" class="icon-button" type="button" title="Show or hide key">Show</button>
+        </div>
+      </section>
+
+      <section class="field">
+        <label for="model">Model</label>
+        <input id="model" type="text" spellcheck="false" value="gemini-2.5-flash">
+      </section>
+
+      <section class="field">
+        <label for="prompt">Instruksi jawaban</label>
+        <textarea id="prompt" rows="5"></textarea>
+      </section>
+
+      <div class="actions">
+        <button id="save" class="secondary" type="button">Save</button>
+        <button id="capture" class="primary" type="button">Capture & Crop</button>
+        <button id="analyzeVisible" class="primary" type="button">Analyze Visible</button>
+      </div>
+
+      <p id="status" class="status" role="status"></p>
+
+      <section class="answer-panel">
+        <div class="answer-head">
+          <h2>Jawaban terakhir</h2>
+          <button id="copyAnswer" class="ghost" type="button">Copy</button>
+        </div>
+        <pre id="latestAnswer">Belum ada jawaban.</pre>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
